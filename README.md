@@ -342,15 +342,6 @@ For authoritative and up-to-date information, consult the official resources lin
 
 ---
 
-## 🧩 Browser & Runtime Notes
-
-- Use a modern browser with **WebGL** enabled for the 3D Solar System, galaxy, and black hole scenes.
-- An active internet connection is recommended because the application loads libraries, fonts, images, audio, and ISS position data from external services.
-- Voice narration requires browser support for the Web Speech API.
-- If the ISS tracker cannot reach its data providers, its live position may be unavailable until connectivity is restored.
-
----
-
 ## 👩‍💻 Developer
 
 **Jannatul Maowa Ariba**  
