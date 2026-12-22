@@ -1,5 +1,6 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  base: '/Cosmic-Odyssey/',
+  // GitHub Pages serves the site under /Cosmic-Odyssey/, but Vercel serves from root.
+  base: process.env.VERCEL ? '/' : '/Cosmic-Odyssey/',
 });
