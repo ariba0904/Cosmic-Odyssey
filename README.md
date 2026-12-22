@@ -16,8 +16,8 @@ The project aims to make space exploration more engaging, accessible, and easier
 
 It also demonstrates how modern web development can be used to create educational and visually interactive applications.
 
-🔗 **Live Demo:** https://ariba0904.github.io/Cosmic-Odyssey/
-                ** https://cosmic-odyssey-jannatul-maowa-ariba.vercel.app/
+🔗 **Live Demo1:** https://ariba0904.github.io/Cosmic-Odyssey/
+🔗 **Live Demo2:** https://cosmic-odyssey-jannatul-maowa-ariba.vercel.app/ 
                 
 ---
 
