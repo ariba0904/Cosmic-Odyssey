@@ -15,8 +15,6 @@
 ![Tailwind CSS](https://img.shields.io/badge/Styling-Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![Deployment](https://img.shields.io/badge/Deployment-GitHub_Pages-222222?style=flat&logo=githubpages&logoColor=white)
 
-**[Visit the Live Experience](https://ariba0904.github.io/Cosmic-Odyssey/) · [Explore the Source Code](https://github.com/ariba0904/Cosmic-Odyssey)**
-
 </div>
 
 ---
