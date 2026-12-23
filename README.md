@@ -6,7 +6,7 @@
 
 **Explore the Solar System. Travel through the Milky Way. Discover black holes. Track the International Space Station. Learn space science through interactive experiences.**
 
-[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Open_Cosmic_Odyssey-06b6d4?style=for-the-badge)](https://ariba0904.github.io/Cosmic-Odyssey/)
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Open_Cosmic_Odyssey-06b6d4?style=for-the-badge)](https://cosmic-odyssey-jannatul-maowa-ariba.vercel.app/)
 [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/ariba0904/Cosmic-Odyssey)
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -27,7 +27,6 @@ Rather than presenting the universe through static pages alone, Cosmic Odyssey l
 
 The project brings together **3D visualization, scientific storytelling, interactive controls, live external data, and self-guided learning** in a single space-themed interface.
 
-> 🚀 **Start exploring:** [https://ariba0904.github.io/Cosmic-Odyssey/](https://ariba0904.github.io/Cosmic-Odyssey/)
 
 ## 🧭 Explore Cosmic Odyssey
 
@@ -347,7 +346,6 @@ Computer Science & Engineering Student · Space Science & Astronomy Enthusiast
 
 - **GitHub:** [@ariba0904](https://github.com/ariba0904)
 - **Portfolio:** [j-m-ariba.vercel.app](https://j-m-ariba.vercel.app/)
-- **Project Repository:** [Cosmic-Odyssey](https://github.com/ariba0904/Cosmic-Odyssey)
 
 ---
 
@@ -363,7 +361,7 @@ No `LICENSE` file is currently included in the repository. Until a license is ad
 
 **One universe. Countless discoveries. Your journey starts here.**
 
-[🚀 Launch Cosmic Odyssey](https://ariba0904.github.io/Cosmic-Odyssey/)
+[🚀 Launch Cosmic Odyssey](https://cosmic-odyssey-jannatul-maowa-ariba.vercel.app/)
 
 Made with curiosity, code, and a love for the cosmos. 💙
 
